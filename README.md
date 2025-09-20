@@ -2,7 +2,7 @@
 
 **`QA analyst`**
 
-Me chamo Thiago, tenho 38 anos e sou natural do Brazil, hoje moro na Australia, com o curso Analyst QA do Bootcamp da TripleTen.
+My name is Thiago, I'm 38 years old, and I'm from Brazil. I currently live in Australia. I graduated as a QA Analyst from TripleTen's Bootcamp.
 
 
 ### 🤖 Linguagens e Tecnologias
